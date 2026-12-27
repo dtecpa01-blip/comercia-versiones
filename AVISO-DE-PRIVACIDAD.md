@@ -1,6 +1,6 @@
 # Aviso de privacidad integral de ComercIA
 
-Última actualización: 2026-12-24
+Última actualización: 2026-12-26
 
 ## Quién es responsable de tus datos
 
@@ -29,6 +29,8 @@ Es opcional y está apagado de fábrica. Solo el dueño puede activarlo, desde l
 ## Lo que NO recabamos
 
 La información de la operación de tu negocio (ventas, productos, inventario, compras, gastos, clientes, proveedores y usuarios) se queda en la computadora de tu tienda. No la recibimos. La única excepción son los cuatro datos de productos nuevos que decidas aportar al Catálogo Maestro.
+
+Si permites que tu celular entre desde otra red, esa información viaja entre tu celular y la computadora de tu tienda cifrada de extremo a extremo: solo esos dos equipos tienen la llave. Ni nosotros ni el proveedor por el que pasa podemos leerla, y no se guarda en el camino. Es opcional, está apagado de fábrica y puedes quitarle el acceso a cualquier celular; el celular conserva la copia que ya tenía.
 
 Si activas el respaldo, una copia CIFRADA de esa información se guarda en tu propio Google Drive, en la carpeta «ComercIA — respaldos». No tenemos acceso a tu Google Drive: ComercIA solo puede ver los archivos que ella misma crea, y solo desde tu computadora.
 
@@ -61,6 +63,7 @@ Para operar, nos apoyamos en proveedores que tratan los datos por nuestra cuenta
 - Google Drive: donde se guardan tus respaldos, dentro de tu propia cuenta.
 - GitHub: desde donde ComercIA descarga sus actualizaciones y el catálogo de productos; no recibe datos de tu negocio.
 - Cloudflare: si conectas tu cuenta de Mercado Pago, por ahí pasa la autorización, sin guardarse. La llave queda cifrada en la computadora de tu tienda, y los cobros van directo de ella a Mercado Pago, que los trata conforme a su propio aviso.
+- Cloudflare también, si permites entrar desde otra red: por ahí pasan los mensajes cifrados entre tu celular y tu tienda. Puede ver las direcciones de internet (IP) que se conectan, la hora y el tamaño de los mensajes, pero no su contenido. Nosotros no guardamos esos datos.
 
 ## Tus derechos
 
